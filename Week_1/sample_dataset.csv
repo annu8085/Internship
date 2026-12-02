@@ -1,0 +1,7 @@
+age,salary,city,education,purchased
+25.0,50000.0,Mumbai,Bachelors,No
+,62000.0,Bengaluru,Masters,Yes
+35.0,,Mumbai,PhD,Yes
+42.0,95000.0,Delhi,Bachelors,Yes
+29.0,58000.0,Bengaluru,Masters,No
+,71000.0,Delhi,Bachelors,Yes
